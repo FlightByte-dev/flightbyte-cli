@@ -1,0 +1,158 @@
+{
+  "flightKey": "TK1:2026-12-22@IST-JFK",
+  "carrierCode": "TK",
+  "flightNumber": "1",
+  "date": "2026-12-22",
+  "fetchedAt": "2026-12-22T14:13:18.720Z",
+  "carrier": {
+    "iata": "TK",
+    "icao": "THY",
+    "name": "Turkish Airlines"
+  },
+  "operatedBy": null,
+  "codeshares": [
+    {
+      "carrier": "6E",
+      "name": "IndiGo",
+      "flightNumber": "4015"
+    },
+    {
+      "carrier": "AV",
+      "name": "Avianca",
+      "flightNumber": "6629"
+    },
+    {
+      "carrier": "B6",
+      "name": "JetBlue",
+      "flightNumber": "6950"
+    },
+    {
+      "carrier": "HY",
+      "name": "Uzbekistan Airways",
+      "flightNumber": "7281"
+    },
+    {
+      "carrier": "PK",
+      "name": "Pakistan International Airlines",
+      "flightNumber": "5001"
+    },
+    {
+      "carrier": "TG",
+      "name": "Thai Airways International",
+      "flightNumber": "9410"
+    }
+  ],
+  "departure": {
+    "airport": {
+      "iata": "IST",
+      "icao": "LTFM",
+      "code": "ISL",
+      "name": "Istanbul Airport",
+      "city": "Istanbul",
+      "state": null,
+      "country": {
+        "code": "TR",
+        "name": "Türkiye",
+        "emoji": "🇹🇷",
+        "flagSvg": "https://api.flightbyte.dev/v1/flags/tr.svg",
+        "flagSvgSquare": "https://api.flightbyte.dev/v1/flags/tr.svg?shape=1x1"
+      },
+      "timezone": "Europe/Istanbul"
+    },
+    "terminal": null,
+    "gate": "D14",
+    "baggage": null,
+    "times": {
+      "scheduledGate": {
+        "utc": "2026-12-22T12:20:00.000Z",
+        "local": "2026-12-22T15:20:00.000",
+        "timezone": "+03"
+      },
+      "estimatedGate": null,
+      "actualGate": {
+        "utc": "2026-12-22T12:21:00.000Z",
+        "local": "2026-12-22T15:21:00.000",
+        "timezone": "+03"
+      },
+      "scheduledRunway": {
+        "utc": "2026-12-22T12:30:00.000Z",
+        "local": "2026-12-22T15:30:00.000",
+        "timezone": "+03"
+      },
+      "estimatedRunway": null,
+      "actualRunway": {
+        "utc": "2026-12-22T12:39:00.000Z",
+        "local": "2026-12-22T15:39:00.000",
+        "timezone": "+03"
+      }
+    },
+    "bestTimeUtc": "2026-12-22T12:21:00.000Z",
+    "delayMinutes": 1
+  },
+  "arrival": {
+    "airport": {
+      "iata": "JFK",
+      "icao": "KJFK",
+      "code": "JFK",
+      "name": "New York John F. Kennedy International Airport",
+      "city": "New York",
+      "state": "NY",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "emoji": "🇺🇸",
+        "flagSvg": "https://api.flightbyte.dev/v1/flags/us.svg",
+        "flagSvgSquare": "https://api.flightbyte.dev/v1/flags/us.svg?shape=1x1"
+      },
+      "timezone": "America/New_York"
+    },
+    "terminal": "1",
+    "gate": null,
+    "baggage": null,
+    "times": {
+      "scheduledGate": {
+        "utc": "2026-12-22T23:20:00.000Z",
+        "local": "2026-12-22T18:20:00.000",
+        "timezone": "EST"
+      },
+      "estimatedGate": {
+        "utc": "2026-12-22T23:36:00.000Z",
+        "local": "2026-12-22T18:36:00.000",
+        "timezone": "EST"
+      },
+      "actualGate": null,
+      "scheduledRunway": {
+        "utc": "2026-12-22T22:10:00.000Z",
+        "local": "2026-12-22T17:10:00.000",
+        "timezone": "EST"
+      },
+      "estimatedRunway": null,
+      "actualRunway": null
+    },
+    "bestTimeUtc": "2026-12-22T23:36:00.000Z",
+    "delayMinutes": 16
+  },
+  "diverted": null,
+  "status": {
+    "code": "A",
+    "label": "Departed",
+    "phase": "en_route",
+    "delayed": false,
+    "cancelled": false,
+    "diverted": false,
+    "departureGateDelayMinutes": 1,
+    "arrivalGateDelayMinutes": 16
+  },
+  "equipment": {
+    "tailNumber": "TC-LJH",
+    "iata": "77W",
+    "name": "Boeing 777-300ER"
+  },
+  "duration": {
+    "scheduledMinutes": 660,
+    "estimatedMinutes": 675,
+    "actualMinutes": null
+  },
+  "alternates": [],
+  "cached": false
+}

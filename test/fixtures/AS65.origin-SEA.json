@@ -1,0 +1,183 @@
+{
+  "flightKey": "AS65:2026-12-21@SEA-KTN",
+  "carrierCode": "AS",
+  "flightNumber": "65",
+  "date": "2026-12-21",
+  "fetchedAt": "2026-12-22T14:14:50.928Z",
+  "carrier": {
+    "iata": "AS",
+    "icao": "ASA",
+    "name": "Alaska Airlines"
+  },
+  "operatedBy": null,
+  "codeshares": [
+    {
+      "carrier": "QR",
+      "name": "Qatar Airways",
+      "flightNumber": "8812"
+    }
+  ],
+  "departure": {
+    "airport": {
+      "iata": "SEA",
+      "icao": "KSEA",
+      "code": "SEA",
+      "name": "Seattle-Tacoma International Airport",
+      "city": "Seattle",
+      "state": "WA",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "emoji": "🇺🇸",
+        "flagSvg": "https://api.flightbyte.dev/v1/flags/us.svg",
+        "flagSvgSquare": "https://api.flightbyte.dev/v1/flags/us.svg?shape=1x1"
+      },
+      "timezone": "America/Los_Angeles"
+    },
+    "terminal": null,
+    "gate": "N9",
+    "baggage": null,
+    "times": {
+      "scheduledGate": {
+        "utc": "2026-12-21T15:00:00.000Z",
+        "local": "2026-12-21T07:00:00.000",
+        "timezone": "PST"
+      },
+      "estimatedGate": null,
+      "actualGate": {
+        "utc": "2026-12-21T15:31:00.000Z",
+        "local": "2026-12-21T07:31:00.000",
+        "timezone": "PST"
+      },
+      "scheduledRunway": {
+        "utc": "2026-12-21T15:28:00.000Z",
+        "local": "2026-12-21T07:28:00.000",
+        "timezone": "PST"
+      },
+      "estimatedRunway": null,
+      "actualRunway": {
+        "utc": "2026-12-21T15:41:00.000Z",
+        "local": "2026-12-21T07:41:00.000",
+        "timezone": "PST"
+      }
+    },
+    "bestTimeUtc": "2026-12-21T15:31:00.000Z",
+    "delayMinutes": 31
+  },
+  "arrival": {
+    "airport": {
+      "iata": "KTN",
+      "icao": "PAKT",
+      "code": "KTN",
+      "name": "Ketchikan International Airport",
+      "city": "Ketchikan",
+      "state": "AK",
+      "country": {
+        "code": "US",
+        "name": "United States",
+        "emoji": "🇺🇸",
+        "flagSvg": "https://api.flightbyte.dev/v1/flags/us.svg",
+        "flagSvgSquare": "https://api.flightbyte.dev/v1/flags/us.svg?shape=1x1"
+      },
+      "timezone": "America/Anchorage"
+    },
+    "terminal": null,
+    "gate": "D1",
+    "baggage": "1",
+    "times": {
+      "scheduledGate": {
+        "utc": "2026-12-21T17:12:00.000Z",
+        "local": "2026-12-21T08:12:00.000",
+        "timezone": "AKST"
+      },
+      "estimatedGate": null,
+      "actualGate": {
+        "utc": "2026-12-21T17:22:00.000Z",
+        "local": "2026-12-21T08:22:00.000",
+        "timezone": "AKST"
+      },
+      "scheduledRunway": {
+        "utc": "2026-12-21T17:12:00.000Z",
+        "local": "2026-12-21T08:12:00.000",
+        "timezone": "AKST"
+      },
+      "estimatedRunway": null,
+      "actualRunway": {
+        "utc": "2026-12-21T17:19:00.000Z",
+        "local": "2026-12-21T08:19:00.000",
+        "timezone": "AKST"
+      }
+    },
+    "bestTimeUtc": "2026-12-21T17:22:00.000Z",
+    "delayMinutes": 10
+  },
+  "diverted": null,
+  "status": {
+    "code": "L",
+    "label": "Arrived",
+    "phase": "arrived",
+    "delayed": false,
+    "cancelled": false,
+    "diverted": false,
+    "departureGateDelayMinutes": 31,
+    "arrivalGateDelayMinutes": 10
+  },
+  "equipment": {
+    "tailNumber": "N644AS",
+    "iata": "73W",
+    "name": "Boeing 737-700 (winglets) Passenger/BBJ1"
+  },
+  "duration": {
+    "scheduledMinutes": 132,
+    "estimatedMinutes": null,
+    "actualMinutes": 111
+  },
+  "alternates": [
+    {
+      "providerFlightId": "1426179182",
+      "carrier": "AS",
+      "departureIata": "SEA",
+      "arrivalIata": "KTN",
+      "scheduledDepartureLocal": "07:00",
+      "scheduledArrivalLocal": "08:12",
+      "selected": true
+    },
+    {
+      "providerFlightId": "1426179191",
+      "carrier": "AS",
+      "departureIata": "KTN",
+      "arrivalIata": "WRG",
+      "scheduledDepartureLocal": "08:59",
+      "scheduledArrivalLocal": "09:44",
+      "selected": false
+    },
+    {
+      "providerFlightId": "1426179197",
+      "carrier": "AS",
+      "departureIata": "WRG",
+      "arrivalIata": "PSG",
+      "scheduledDepartureLocal": "10:28",
+      "scheduledArrivalLocal": "10:52",
+      "selected": false
+    },
+    {
+      "providerFlightId": "1426179204",
+      "carrier": "AS",
+      "departureIata": "PSG",
+      "arrivalIata": "JNU",
+      "scheduledDepartureLocal": "11:36",
+      "scheduledArrivalLocal": "12:23",
+      "selected": false
+    },
+    {
+      "providerFlightId": "1426179205",
+      "carrier": "AS",
+      "departureIata": "JNU",
+      "arrivalIata": "ANC",
+      "scheduledDepartureLocal": "13:13",
+      "scheduledArrivalLocal": "15:06",
+      "selected": false
+    }
+  ],
+  "cached": false
+}

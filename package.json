@@ -1,0 +1,17 @@
+{
+  "name": "flightbyte-cli",
+  "version": "0.1.0",
+  "description": "Flight status CLI: look flights up by number, watch them, and follow their signed webhooks in the terminal or on localhost.",
+  "type": "module",
+  "bin": { "flightbyte": "bin/flightbyte.js" },
+  "files": ["bin", "src"],
+  "engines": { "node": ">=20.19" },
+  "scripts": { "test": "node --test" },
+  "dependencies": { "flightbyte": "^1.0.1" },
+  "keywords": ["flight-status", "flight-status-cli", "flight-tracker", "flight-tracking", "flight-api", "flights", "aviation", "airline", "cli", "command-line", "terminal", "webhooks", "webhook-forwarding", "localhost"],
+  "homepage": "https://flightbyte.dev",
+  "repository": { "type": "git", "url": "git+https://github.com/FlightByte-dev/flightbyte-cli.git" },
+  "bugs": "https://github.com/FlightByte-dev/flightbyte-cli/issues",
+  "author": "FlightByte (https://flightbyte.dev)",
+  "license": "MIT"
+}
